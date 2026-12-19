@@ -18,13 +18,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 6 hrs 2 mins
+Total Time: 4 hrs 36 mins
 
-unknown    2 hrs 47 mins         ███████████▓░░░░░░░░░░░░░   46.26 %
-Python     1 hrs 39 mins         ██████▓░░░░░░░░░░░░░░░░░░   27.21 %
-Markdown   0 hrs 51 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.06 %
-Go         0 hrs 13 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 %
-HTML       0 hrs 13 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 %
+unknown    2 hrs 32 mins         █████████████▓░░░░░░░░░░░   54.96 %
+Python     1 hrs 4 mins          █████▓░░░░░░░░░░░░░░░░░░░   23.06 %
+Markdown   0 hrs 33 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.00 %
+Go         0 hrs 13 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.77 %
+Text       0 hrs 12 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 %
 ```
 
 <!--END_SECTION:waka-->
